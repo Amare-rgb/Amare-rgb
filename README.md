@@ -8,7 +8,8 @@
 
 <br/>
 
-<img src="YOUR-PHOTO-URL" width="220" style="border-radius: 12px;" alt="Amare Mesele" />
+<img src="Name		
+Amarephoto.jpg" width="220" style="border-radius: 12px;" alt="Amare Mesele" />
 
 <h3>Amare Mesele</h3>
 
