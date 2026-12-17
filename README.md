@@ -3,17 +3,17 @@
 # Amare Mesele
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=2F81F7&center=true&vCenter=true&width=900&lines=Full-Stack+%26+Mobile+App+Developer+%F0%9F%9A%80;4th-Year+Information+Systems+Student+%40+UoG+%F0%9F%8E%93;React+Native+%7C+Next.js+%7C+Node.js+%7C+Django+%7C+PostgreSQL;Dream+More+Project+Leader+%F0%9F%92%BB" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=38BDF8&center=true&vCenter=true&width=880&lines=Full-Stack+%26+Mobile+App+Developer+%F0%9F%9A%80;React+Native+%7C+Next.js+%7C+Node.js+%7C+Django+%7C+PostgreSQL;Dream+More+Project+Leader+%F0%9F%92%BB;Building+Scalable+Web+%26+Mobile+Products" alt="Typing SVG" />
 </p>
 
 <br/>
 
-<img src="Amarephoto.jpg" width="220" style="border-radius: 12px;" alt="Amare Mesele" />
+<img src="Amarephoto.jpg" width="220" height="220" style="border-radius: 50%; object-fit: cover; border: 3px solid #38BDF8;" alt="Amare Mesele" />
 
 <h3>Amare Mesele</h3>
 
 <p>
-  <img src="https://img.shields.io/badge/FULL--STACK%20%26%20MOBILE-DEVELOPER-1f2937?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/FULL--STACK%20%26%20MOBILE-DEVELOPER-111827?style=for-the-badge" />
   <img src="https://img.shields.io/badge/REACT%20NATIVE%20%2B%20NEXT.JS-STACK-2563eb?style=for-the-badge" />
   <img src="https://img.shields.io/badge/GONDAR%2C%20ETHIOPIA-%F0%9F%87%AA%F0%9F%87%B9-db2777?style=for-the-badge" />
 </p>
@@ -37,9 +37,9 @@
 
 ## 🚀 About Me
 
-> *Information Systems student & full-stack/mobile developer crafting practical, scalable software*
+> *Full-stack and mobile app developer crafting practical, scalable software*
 
-I'm a **full-stack and mobile app developer** based in **Gondar, Ethiopia 🇪🇹**, and a 4th-year **Information Systems** student at the **University of Gondar** (GPA: 3.10), serving as **Project Leader at Dream More**.
+I'm a **full-stack and mobile app developer** based in **Gondar, Ethiopia 🇪🇹**, and **Project Leader at Dream More**.
 
 My sweet spot is turning real-world operational and commercial workflows into clean web platforms, cross-platform mobile apps, and reliable backend systems.
 
